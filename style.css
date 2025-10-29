@@ -1,0 +1,100 @@
+@font-face {
+    font-family: xyz;
+    src: url(./NaxrsoulCather-E4PWe.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(130deg, #311756, #000000);
+
+}
+.main{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 40px 20px;
+    background-size: cover;
+    background: transparent;
+}
+.card{
+    height: 300px;
+    width: 250px;
+    display: flex;
+    color: rgb(226, 232, 230);
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    background: transparent;
+    background: linear-gradient(120deg, rgb(90, 13, 88), rgb(56, 2, 56), rgb(52, 3, 56));
+}
+.card:hover{
+    box-shadow: 0px 0px 20px rgba(181, 8, 255, 0.433);
+    transition: 10ms;
+    background: linear-gradient(-150deg, rgb(62, 55, 62), rgba(98, 43, 98, 0.795), rgb(63, 3, 69));
+}
+
+img{
+    height: 100px;
+    width: 100px;
+    border: none;
+    border-radius: 50%;
+    background: greenyellow;
+    object-fit: cover;
+    margin: 30px;
+    object-position: center top;
+    box-shadow: 0px 0px 25px rgba(225, 0, 255, 0.693);
+}
+ul{
+    margin-top:-3px ;
+    text-align: center;
+    list-style-type: none;
+    margin-left: 4px;
+    font-weight: 100;
+    font-size: 12px;
+    color: #8308bc;
+    text-shadow: 0px 0px 25px rgba(225, 0, 255, 0.693);
+
+}
+b{
+    font-size: 15px;
+}
+p{
+    text-align: center;
+    font-size: 14px;
+    color: #8308bc;
+    text-shadow: 0px 0px 25px rgba(225, 0, 255, 0.693);
+}
+h1{
+    color: rgb(136, 9, 255);
+    margin-top:-20px;
+    margin-bottom: 2px;
+    font-family: xyz;
+    font-weight: 100;
+    font-size: 50px;
+    text-shadow: 0px 0px 25px rgba(225, 0, 255, 0.693);
+
+}
+.list{
+    height: 50px;
+    width: 200px;
+}
+#tank{
+    object-position: center;
+}
+#jima{
+    object-position: 0px -35px;
+}
+#kaisel{
+    object-position: center -25px;
+}
+#baran{
+    object-position: -50px ;
+}
+#greed{
+    object-position: center -23px;
+}
